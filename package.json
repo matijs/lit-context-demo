@@ -1,0 +1,16 @@
+{
+  "name": "lit-context-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite"
+  },
+  "devDependencies": {
+    "prettier": "3.8.3",
+    "vite": "8.0.9"
+  },
+  "dependencies": {
+    "@lit/context": "1.1.6",
+    "lit": "3.3.2"
+  }
+}
